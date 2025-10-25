@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Container do login */
+.login-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 350px;
+}
+
+.login-container h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: normal; 
+  color: #222;
+}
+
+.slogan {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.login-container img {
+  width: 180px;
+  margin-bottom: 5px; /* diminui espaço abaixo da imagem */
+}
+
+.login-title {
+  font-size: 18px;
+  margin-top: 5px;  /* diminui espaço acima do título */
+  margin-bottom: 25px;
+  color: #8d20db;
+  font-weight: normal; /* texto normal, sem negrito */
+}
+
+/* Estilo do formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+form button {
+  background-color: #8d20db;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background-color: #8d20db;
+}
+
+/* Mensagem de registro */
+.register {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.register a {
+  color: #8d20db;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}
